@@ -1,0 +1,187 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin: 0; /* Remove default margin */
+}
+.auth-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.auth-info span {
+    font-weight: bold;
+    color: #555;
+}
+.form-group {
+    margin-bottom: 20px;
+}
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+input[type="text"], input[type="date"], input[type="password"], select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+    box-sizing: border-box; /* Ensure padding doesn't increase width */
+}
+button {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+button:hover {
+    background-color: #2980b9;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 30px;
+}
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+th {
+    background-color: #f8f9fa;
+    font-weight: bold;
+}
+.priority-high {
+    color: #e74c3c;
+    font-weight: bold;
+}
+.priority-medium {
+    color: #f39c12;
+}
+.priority-low {
+    color: #27ae60;
+}
+.completed {
+    text-decoration: line-through;
+    color: #95a5a6;
+}
+.overdue {
+    background-color: #ffebee;
+}
+.action-btn {
+    padding: 5px 10px;
+    margin-right: 5px;
+    border-radius: 3px;
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    display: inline-block; /* Ensure consistent sizing */
+    text-align: center;
+}
+.edit-btn {
+    background-color: #f39c12;
+}
+.edit-btn:hover {
+    background-color: #e67e22;
+}
+.delete-btn {
+    background-color: #e74c3c;
+}
+.delete-btn:hover {
+    background-color: #c0392b;
+}
+.complete-btn {
+    background-color: #27ae60;
+}
+.complete-btn:hover {
+    background-color: #219653;
+}
+.task-form {
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+.form-header {
+    margin-bottom: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+/* Styles for Login/Register pages */
+.auth-container {
+    max-width: 400px;
+    margin-top: 50px;
+    padding: 40px;
+}
+.auth-container h1 {
+    margin-bottom: 25px;
+}
+.auth-link {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+}
+.auth-link a {
+    color: #3498db;
+    text-decoration: none;
+    font-weight: bold;
+}
+.auth-link a:hover {
+    text-decoration: underline;
+}
+.error-message {
+    color: #e74c3c;
+    background-color: #fdeded;
+    border: 1px solid #e74c3c;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* New styles for login/register buttons in index.php header */
+.login-btn, .register-btn, .logout-btn {
+    background-color: #3498db;
+    padding: 8px 15px;
+    font-size: 14px;
+    margin-right: 0; /* Remove right margin for these */
+}
+.logout-btn {
+    background-color: #e74c3c; /* Red for logout */
+}
+.login-btn:hover {
+    background-color: #2980b9;
+}
+.register-btn:hover {
+    background-color: #2980b9;
+}
+.logout-btn:hover {
+    background-color: #c0392b;
+}
